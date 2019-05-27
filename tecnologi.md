@@ -1,4 +1,5 @@
-cosa cazzo abbiam usat
+#TECNOLOGIE UTLIZZATE
+##CLIENT
 react
 js
 node
